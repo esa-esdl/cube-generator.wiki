@@ -24,6 +24,8 @@ Description:
   * `0.2.3_1` (cube model 0.2.3, first generation)
   * `0.2.3_after2005` (cube model 0.2.3, only has data from 2005 onwards)
   * `1.0.1_forcate` (cube model 1.0.1, generated for usage by [CATE](https://github.com/CCI-Tools/cate-desktop) - an external software)
+  * `1.0.1_europe`(cube model 1.0.1, only for europe region)
+  * `1.0.1_20022005`(cube model 1.0.1, only for period 2002-2005)
 
 ## Directory structure
 
