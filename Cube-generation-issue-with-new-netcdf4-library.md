@@ -155,6 +155,7 @@ from cablab import Cube
 cube = Cube.open("/path/to/cube)
 cube.data.dataset()
 ```
-According to [this issue](https://github.com/shoyer/h5netcdf/issues/16) and [this issue](https://github.com/Unidata/netcdf-c/issues/298), it is due to some created attributes 
+According to [this issue](https://github.com/shoyer/h5netcdf/issues/16) and [this issue](https://github.com/Unidata/netcdf-c/issues/298), it is caused by a global attribute with a certain type that is created by the new netcdf4 library, that is not interpreted correctly by the h5py reader.
 
 ## Workaround
+Use netcdf4 1.2.2 to generate the cube.
