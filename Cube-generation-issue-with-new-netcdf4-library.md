@@ -151,7 +151,7 @@ OSError: Unable to read attribute (no appropriate function for conversion path)
 ```
 The error above occurred when executing
 ```python
-from cablab import Cube
+from esdl import Cube
 cube = Cube.open("/path/to/cube)
 cube.data.dataset()
 ```
